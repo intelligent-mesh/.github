@@ -8,6 +8,8 @@
 
 <p align="center">Build applications from reusable capabilities and run them across your devices.</p>
 
+<p align="center"><a href="https://www.intelligent-mesh.com/">Intelligent Mesh website</a></p>
+
 ---
 
 ## What we build
