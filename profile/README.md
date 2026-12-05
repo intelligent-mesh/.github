@@ -1,21 +1,23 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/intelligent-mesh/.github/main/profile/assets/intelligent-mesh-banner.jpg" alt="Connected blue nodes on a dark mesh" width="100%">
+</p>
+
 <h1 align="center">Intelligent Mesh</h1>
 
 <p align="center"><strong>A modular runtime for agents, workflows, and tools.</strong></p>
 
-<p align="center">Compose the capabilities an application needs. Run them across the devices you use.</p>
+<p align="center">Build applications from reusable capabilities and run them across your devices.</p>
 
 ---
 
-## How Intelligent Mesh works
+## What we build
 
-| Layer | Role |
+| | |
 | --- | --- |
-| **Runtime** | Loads Cordis plugins, discovers their capabilities, and coordinates execution. |
-| **Plugins** | Connect applications to tools and providers through reusable integrations. |
-| **Applications** | Assemble plugins into workflows and device experiences, with their own configuration and data. |
+| **Runtime** | Discovers capabilities and coordinates how applications invoke them. |
+| **Plugins** | Connect tools and providers through reusable integrations. |
+| **Applications** | Bring those capabilities together in workflows and device experiences. |
 
-Applications select the capabilities they need. The runtime gives those capabilities a common way to be discovered and invoked.
+## Project access
 
-## About this organization
-
-This is the GitHub home for the Intelligent Mesh runtime, its plugin ecosystem, and the applications built on it. Project repositories currently require access.
+This organization is the home of the Intelligent Mesh project. Project repositories are visible to authorized collaborators.
